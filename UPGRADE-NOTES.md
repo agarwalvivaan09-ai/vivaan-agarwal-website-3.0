@@ -40,5 +40,5 @@
 1. **Zenodo DOI** for the HFRI paper: add it to `research-hfri.html` (hero buttons and the "Cite as" box).
 2. **Howrah Forgings PDFs** (product-report, cost-analysis, calcutta-steel-letter, howrah-forgings-letter,
    howrah-forgings-certificate) were never in the repo, so their broken links were removed. Upload them and add links back.
-3. **404 page** uses `/vivaan-dev/` as its base path (as before). Change the `<base href>` in `404.html` if the site is served from another path.
+3. **404 page** uses `/vivaan-agarwal-website-3.0/` as its base path (as before). Change the `<base href>` in `404.html` if the site is served from another path.
 4. Submit `sitemap.xml` (updated) in Google Search Console.
