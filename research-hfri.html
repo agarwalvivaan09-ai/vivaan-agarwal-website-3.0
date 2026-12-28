@@ -81,7 +81,7 @@
 <div><strong>12,000+</strong><h3>Real households</h3><p>Survey of Consumer Finances 2025 and 2022, and the 2007–09 SCF Panel, with survey weights and multiple imputation.</p></div>
 <div><strong>1 in 5</strong><h3>Lowest-scoring tenth</h3><p>About 20.9% of the lowest-scoring families were two months or more behind on a loan. In the top tenth, almost none were.</p></div>
 <div><strong>0.709 → 0.752</strong><h3>Recognising trouble now</h3><p>Average AUC across five signs of distress, from the original equal weights to the revised weights.</p></div>
-<div><strong>0.725</strong><h3>Predicting trouble later</h3><p>2007 scores predicting new delinquency by 2009, against 0.657 for emergency savings alone.</p></div>
+<div><strong>0.725</strong><h3>Predicting trouble later</h3><p>AUC of the original index: 2007 scores predicting new delinquency by 2009. The revised index scores 0.718, and emergency savings alone 0.657.</p></div>
 <div><strong>10 of 10</strong><h3>Held-out tests won</h3><p>On families the weights were never chosen on, the revised index beat the original in every split.</p></div>
 <div><strong>5 / 30 / 55 / 10</strong><h3>Revised weights</h3><p>Savings, Debt, Emergency, Stability, chosen from 1,770 combinations.</p></div>
 </div></div>
@@ -147,7 +147,7 @@
       <div class="content"><p>Each version of the index was judged on two jobs: recognising families in trouble now, and predicting which families would get into trouble later. The two jobs pulled the weights in opposite directions.</p><div class="cards">
 <div class="phase-card"><span>STAGE 1</span><h3>Build and simulate</h3><p>Built the five scoring curves and tested the index on 1,000 simulated households observed for 12 months. HFRI correlated 0.873 with an ONS-style liquidity benchmark, and rankings barely changed under moderate changes to the weights.</p></div>
 <div class="phase-card"><span>STAGE 2</span><h3>Trouble now</h3><p>On SCF 2025, the original index scored an AUC of 0.736 for being badly behind on payments, and still cut the odds of trouble by about 30% per 10 points after accounting for income, age and family size. Emergency savings mattered most.</p></div>
-<div class="phase-card"><span>STAGE 3</span><h3>Trouble later</h3><p>On the 2007–09 panel the result flipped. Debt was the strongest warning sign of trouble after the crisis, and the full index beat emergency savings alone. Savings explain trouble now; debt explains trouble later.</p></div>
+<div class="phase-card"><span>STAGE 3</span><h3>Trouble later</h3><p>On the 2007–09 panel the result flipped. Debt became a powerful warning sign: every extra 10 points on the Debt score cut the odds of falling badly behind by about 16%, and the full index beat emergency savings alone. Savings explain trouble now; debt explains trouble later.</p></div>
 <div class="phase-card"><span>STAGE 4</span><h3>Reweight and check</h3><p>All 1,770 weight combinations were tested and the choice was checked on held-out families. 5/30/55/10 is practically tied with the best and almost exactly the average of the weights chosen in ten fair tests.</p></div>
 </div></div>
     </section><section class="case-sec" id="bands">
